@@ -1,6 +1,6 @@
 # <I><U>Need Statement:
 
-  A Food Industry uses machines to mix the Ingredients. Due to the Pandemic, there is shortage of man power and the Authorities of the industry wish to have an Automatic Mixing Machine for their work.
+  A Food Industry uses machines to mix the Ingredients. Due to the Pandemic, there is a shortage of man power and the Authorities of the industry wish to have an Automatic Mixing Machine for their work.
 
 ## 1. <U>Questions and Answers:
 
