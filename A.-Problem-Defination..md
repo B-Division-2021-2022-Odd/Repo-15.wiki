@@ -11,7 +11,7 @@
 |2|How many types of mixing it should perform?|Single|Objective|
 |3|How long are you willing to run the machine for a day?|3Hours|Constrain|
 |4|What should be the capacity of machine?|2Ltrs|Constrain|
-|5|Should the machine be Portable?|Yes|Function|
+|5|Should the machine be Portable?|Yes|Object|
 |6|What should be the Dimensions of the machine?|Length=2ft, Height=2ft|Constrain|
 |7|Should the machine have indicator?|Yes|Function|
 |8|What should be the budget of the machine?|Rupee.5000|Constrain|
@@ -30,20 +30,40 @@
 
 
 
-### 3.<U> Client's View of project:
+##  3.<U>Identifying Objective of Client:
 
             Table 3: Objectives identified
 
 |Sl.No|Objective|
 |-----|---------|
-|1|An Automatic machine|
+|1|An Automatic Machine|
 |2|Machine should be portable|
-|3|Machine should perform clean mixing|
-|4|Machine should be User-Friendly|
+|3|Machine should be User-Friendly|
+|4|It should be doing single type of mixing|
 
 
 ### Problem Definition 01:-
 <I>Design an Automatic mixing machine, which should perform neat and clean mixing, should also be portable and user-friendly.
+
+
+## <U>4. Identifying the Constrains:
+
+      Table 4: Identified Constraints
+
+|Sl.No|Constrain|
+|-----|---------|
+|1|The Machine should work for 3Hrs a Day|
+|2|The Machine Capacity should be up-to 2Ltrs|
+|3|Dimension should be 4cubic.ft|
+|5|Cost of the machine should be under rupee.5000|
+|6|The weight of the Machine should be upto 5Kgs.|
+
+
+### Problem Definition 02:-
+<I>Design an Automatic mixing machine, which should perform neat and clean mixing, should also be portable and user-friendly. The Machine should be capable to work for 3Hrs. a day, and its capacity should be up-to 2Ltrs. The volume should not be more than 4Cubic.ft, And the cost of Machine should be less than Rs.5000. 
+
+
+
 
 
 
