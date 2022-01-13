@@ -16,7 +16,16 @@
 |7|Should the machine have indicator?|Yes|Function|
 |8|What should be the budget of the machine?|Rupee.5000|Constrain|
 |9|What should be the weight of the machine?|5Kgs.|Constrain|
-|10|should the machine be user friendly?|Yes|Objective|
+|10|Any other requirements?|It should perform clean Mixing|Function|
 
+
+## 2. Requirements and Survey Results:
+
+              Table 2: Observation from a survey report
+|Sl.No|Observations|Requirements|
+|-----|------------|------------|
+|1|Materials to be used|Environmental friendly|
+|2|Weight of machine|Easy to move|
+|3|User interface|Easy to understand the working and friendly|
 
 
