@@ -17,6 +17,7 @@
 |8|What should be the budget of the machine?|Rupee.5000|Constrain|
 |9|Should the machine be user friendly?|Yes|Objective|
 |10|Any other requirements?|It should perform clean Mixing|Function|
+|11|Should the machine have storage system?|Yes|Function|
 
 
 ## 2.<U> Requirements and Survey Results:
