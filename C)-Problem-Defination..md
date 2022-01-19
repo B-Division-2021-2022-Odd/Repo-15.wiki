@@ -4,7 +4,7 @@
 
 ## 1. <U>Questions and Answers:
 
-                     Table 1: Questions and answers
+                     Table (i): Questions and answers
 |Sl.No|Questions|Answers|Classification of Answers|
 |-----|---------|-------|-------------------------|
 |1|What kind of machine should it be?|Automatic|Objective|
