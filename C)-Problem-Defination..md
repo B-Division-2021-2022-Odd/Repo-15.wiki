@@ -4,7 +4,7 @@
 
 ## 1. <U>Questions and Answers:
 
-                     Table (i): Questions and answers
+                     Table(i): Questions and answers
 |Sl.No|Questions|Answers|Classification of Answers|
 |-----|---------|-------|-------------------------|
 |1|What kind of machine should it be?|Automatic|Objective|
@@ -22,7 +22,7 @@
 
 ## 2.<U> Requirements and Survey Results:
 
-              Table 2: Observation from a survey report
+              Table(ii): Observation from a survey report
 |Sl.No|Observations|Requirements|
 |-----|------------|------------|
 |1|Materials to be used|Environmental friendly|
@@ -33,7 +33,7 @@
 
 ##  3.<U>Identifying Objective of Client:
 
-            Table 3: Objectives identified
+            Table(iii): Objectives identified
 
 |Sl.No|Objective|
 |-----|---------|
@@ -49,7 +49,7 @@
 
 ## <U>4. Identifying the Constrains:
 
-      Table 4: Identified Constraints
+      Table(iv): Identified Constraints
 
 |Sl.No|Constrain|
 |-----|---------|
