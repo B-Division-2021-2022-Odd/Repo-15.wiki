@@ -26,5 +26,5 @@
 |1|Input|||||
 |2|Assembling tank|||||
 |3|Impeller|||||
-|4|Dispencer|||||
-|5|Indicator|<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/LIGHT%20indicator.jpeg" alt="LED indicator" width="80px" height="80px">|<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/buzzer%20indicator.jpg" alt="Buzzer" width="80px" length="80px">|||
+|4|Dispenser|||||
+|5|Indicator|<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/LIGHT%20indicator.jpeg" alt="LED indicator" width="80px" height="80px">|<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/buzzer%20indicator.jpg" alt="Buzzer" width="80px" length="80px">|<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/LCD%20indicator.jpg" alt="LCD" width="80px" length="80px">|<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Speaker%20Indicator.jpg" alt="Speaker" width="80px" height="80px">|
