@@ -14,4 +14,4 @@
 
 ### <U>2. Function tree</U>
 
-<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Function%20tree%20sc.png" alt="Function tree" style="width:280px;height:280px">
+<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Function%20tree%20sc.png" alt="Function tree" style="width:230px;height:420px">
