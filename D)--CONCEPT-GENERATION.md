@@ -24,7 +24,7 @@
 |sl.no|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |-----|------------|-------|-------|-------|-------|
 |1|Input|||||
-|2|Assembling tank|||||
-|3|Impeller|||||
+|2|Assembling tank|<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Cylindrical%20tank.jpg" alt="Cylindrical tank" width="80px" height="80px">||||
+|3|Impeller|<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/paddle%20shaft.jpg" alt="Paddle shaft" width="80px" heigth="80px">|<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Ribbion%20shaft.jpg" alt="Ribbion shaft" width="80px" height="80px">|<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Twin%20shaft%201.jpg" alt="twin shaft" width="80px" height="80px">||
 |4|Dispenser|||||
 |5|Indicator|<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/LIGHT%20indicator.jpeg" alt="LED indicator" width="80px" height="80px">|<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/buzzer%20indicator.jpg" alt="Buzzer" width="80px" length="80px">|<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/LCD%20indicator.jpg" alt="LCD" width="80px" length="80px">|<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Speaker%20Indicator.jpg" alt="Speaker" width="80px" height="80px">|
