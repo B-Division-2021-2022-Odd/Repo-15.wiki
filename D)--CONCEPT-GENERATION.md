@@ -19,6 +19,11 @@
 
 ### <U>3. Morphological chart</U>
 
+         Table(ii): Morphological chart
+
+|sl.no|Subfunctions|Means 1|Means 2|Means 3|Means 4|
+|-----|------------|-------|-------|-------|-------|
+|1|
 
 
 
