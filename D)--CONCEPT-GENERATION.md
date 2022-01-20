@@ -23,12 +23,8 @@
 
 |sl.no|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |-----|------------|-------|-------|-------|-------|
-|1|Input|
-
-
-
-
-
-
-
-
+|1|Input|||||
+|2|Assembling tank|||||
+|3|Impeller|||||
+|4|Dispencer|||||
+|5|Indicator|||||
