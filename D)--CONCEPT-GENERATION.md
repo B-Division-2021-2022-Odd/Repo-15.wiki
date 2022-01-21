@@ -31,4 +31,4 @@
 |5|Motor|<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/DC%20motor.jpg" alt="DC Motor" width="80px" height="80px">|<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Stepper%20motor.jpg" alt="Stepper motor" width="80px" height="80px">|<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Servo%20motor.jpg" alt="Servo motor" width="80px" height="80px">||
 
 
-### <U>4. Designs</U>
+### <U>4. Generated Designs</U>
