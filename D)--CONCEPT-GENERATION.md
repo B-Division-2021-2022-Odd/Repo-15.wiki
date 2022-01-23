@@ -33,5 +33,20 @@
 
 ### <U>4. Generated Concepts</U>
 
-4.1 Concept-1
+<U><B>4.1 Concept-1</B></U>
+<Br><img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/design-2.jpeg" alt="Balaji's design" width="680px" height="490px"></Br>
+
+                Fig (i): Conceptual Design-1 
+
+
+<U><B>4.2 Concept-2</B></U>
+<Br><img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/design-1.jpeg" alt="Sampada's design" width="680px" height="490px"></Br>
+
+               Fig (ii): Conceptual Design-2
+
+<U><B>4.3 Concept-3</U></B>
+<Br><img src="" alt="Vishal's design" width="680px" height="490px"></Br>
+
+              Fig (iii): Conceptual Design-3
+
 
