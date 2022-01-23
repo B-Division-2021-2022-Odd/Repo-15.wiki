@@ -45,7 +45,7 @@
                Fig (ii): Conceptual Design-2
 
 <U><B>4.3 Concept-3</U></B>
-<Br><img src="" alt="Vishal's design" width="680px" height="490px"></Br>
+<Br><img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Design-3.jpeg" alt="Vishal's design" width="680px" height="490px"></Br>
 
               Fig (iii): Conceptual Design-3
 
