@@ -17,7 +17,7 @@
 <img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Function%20tree%20sc.png" alt="Function tree" width="930px" height="720px">
 
 
-### <U>3. Morphological chart</U>
+### <U>3. Establishing Means-Morphological chart</U>
 
          Table(ii): Morphological chart
 
