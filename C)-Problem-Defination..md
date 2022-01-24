@@ -69,12 +69,13 @@
 |Sl.No|Functions|
 |-----|--------|
 |1|Adding of the Raw material|
-|2|The Machine should perform clean mixing|
-|3|Indicator to indicate the end of mixing|
+|2|Hygienic mixing|
+|3|Display|
+|4|Indicate|
 
 
-### Problem Defination 03:-
-<I>Design an Automatic mixing machine, which should perform neat and clean mixing, should also be portable and user-friendly. The Machine should be capable to work for 3Hrs. a day, and its capacity should be up-to 2Ltrs. The volume should not be more than 4Cubic.ft, And the cost of Machine should be less than Rs.5000. The machine should be able to add the raw material and it should perform clean mixing, the machine should also have an Indicator to inform the operator that the mixing has been completed.
+### Problem Definition 03:-
+<I>Design an Automatic mixing machine, which should perform hygienic mixing, which should have a display system, which should have a indicator to notify after the work is done, should also be portable and user-friendly. The Machine should be capable to work for 3Hrs. a day, and its capacity should be up-to 2Ltrs. The volume should not be more than 4Cubic.ft, And the cost of Machine should be less than Rs.5000. The machine should be able to add the raw material and it should perform clean mixing, the machine should also have an Indicator to inform the operator that the mixing has been completed.
 
 
 
