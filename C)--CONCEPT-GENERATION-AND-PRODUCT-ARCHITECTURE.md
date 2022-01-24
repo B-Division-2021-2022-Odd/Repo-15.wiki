@@ -16,6 +16,10 @@
 
 <img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/function%20chart.jpeg " alt="Function tree" width="930px" height="720px">
 
+### <U>3. Function clustering</U>
+
+<img src="" alt="Function clustering" width="930px" height="720px">
+
 ### <U>3. Sub Systems Identified
           1.Adding unit
           2.Mixing unit
