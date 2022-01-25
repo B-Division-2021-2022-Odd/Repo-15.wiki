@@ -13,11 +13,11 @@
 
 ### <U>2. Function tree</U>
 
-<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/function%20chart.jpeg " alt="Function tree" width="930px" height="720px">
+<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/function%20chart.jpeg " alt="Function tree" width="720px" height="630px">
 
 ### <U>3. Function clustering</U>
 
-<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/function%20clustering.jpeg" alt="Function clustering" width="550px" height="550px">
+<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Clustring%20Chart.png" alt="Function clustering" width="550px" height="550px">
 
 ### <U>4. Sub Systems Identified
           1.Adding unit
