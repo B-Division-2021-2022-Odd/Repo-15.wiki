@@ -5,12 +5,11 @@
 |sl.no|Functions|
 |-----|---------|
 |1|Adding the Raw material|
-|2|Adding the Spices|
-|3|Indicate the on/off state of the motor|
-|4|Indicate the start of process|
-|5|Mixing the Ingridents|
-|6|Dispensing the mixed Product|
-|7|Indicate the process completion| 
+|2|Indicate the on/off state of the motor|
+|3|Indicate the start of process|
+|4|Mixing the Ingridents|
+|5|Dispensing the mixed Product|
+|6|Indicate the process completion| 
 
 ### <U>2. Function tree</U>
 
