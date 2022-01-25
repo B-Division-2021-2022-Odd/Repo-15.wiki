@@ -17,7 +17,7 @@
 
 ### <U>3. Function clustering</U>
 
-<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/function%20clustering.jpeg" alt="Function clustering" width="930px" height="720px">
+<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/function%20clustering.jpeg" alt="Function clustering" width="550px" height="550px">
 
 ### <U>4. Sub Systems Identified
           1.Adding unit
@@ -53,7 +53,7 @@
                Fig (ii): Conceptual Design-2
 
 <U><B>4.3 Concept-3</U></B>
-<Br><img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Design-3.jpeg" alt="Vishal's design" width="680px" height="490px"></Br>
+<Br><img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/WhatsApp%20Image%202022-01-25%20at%2011.09.16%20AM.jpeg" alt="Vishal's design" width="680px" height="490px"></Br>
 
               Fig (iii): Conceptual Design-3
 
