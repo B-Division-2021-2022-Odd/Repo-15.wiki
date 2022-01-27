@@ -40,7 +40,7 @@
 |1|An Automatic Machine|
 |2|Machine should be portable|
 |3|Machine should be User-Friendly|
-|4|It should be doing single type of mixing|
+|4|It should be doing single ingredient of mixing|
 
 
 ### Problem Definition 01:-
@@ -75,7 +75,7 @@
 
 
 ### Problem Definition 03:-
-<I>Design an automatic machine, that perform's a hygenic mixing and has display system of on going performance, which should have a indicator to notify after the completion of given task. The machine should also be portable and user-friendly and be able to run for 3 Hrs a day. It should have a carrying capacity of 2ltrs. And the machine should be designed below 5000rs. Also the machine should be able to to indicate the user that the mixing have completed sucessfully.
+<I>Design an automatic machine, that perform's a hygenic mixing and has display system of on going process , which should have a indicator to notify after the completion of given task. The machine should also be portable and user-friendly and be able to run for 3 Hrs a day. It should have a carrying capacity of 2ltrs. And the machine should be designed below 5000rs. Also the machine should be able to to indicate the user that the mixing have completed sucessfully.
 
 
 
