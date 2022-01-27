@@ -56,4 +56,4 @@
 <Br><img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/WhatsApp%20Image%202022-01-25%20at%2011.09.16%20AM.jpeg" alt="Vishal's design" width="680px" height="490px"></Br>
 
               Fig (iii): Conceptual Design-3
-
+![https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/78ed71ece8374c3f90bd42b8a19b45f241136407/WhatsApp%20Image%202022-01-27%20at%208.05.49%20AM.jpeg](https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/78ed71ece8374c3f90bd42b8a19b45f241136407/WhatsApp%20Image%202022-01-27%20at%208.05.49%20AM.jpeg)
