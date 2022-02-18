@@ -1,9 +1,37 @@
-| Design objectives| weight | conceptual design 1|conceptual design 2 | conceptual design 3 |conceptual design 4|
-|-------|-------------|--------|---|----|--|
-|aesthetics|4|||Datum|
-|cost|2||| Datum|
-|installation|1|||Datum|
-|safety|9||| Datum|
-|ease to use|3||| Datum|
-|maintenance|5||| Datum|
-|space|6||| Datum|
+## <U>1.Assign weights to Objective.</U>
+
+     Table(i): Weigh of Objective.
+
+|Sl.no|Objectives|Weight|
+|-----|----------|------|
+|1|Cost|5|
+|2|Portable|2|
+|3|User friendly|6|
+|4|Installation|5|
+|5|Safety|9|
+|6|Space|3|
+|7|Aesthetic|7|
+
+## <U>2.PUGH Chart</U>
+
+     Table(ii): Pugh chart.
+
+|Sl.no| Design objectives| weight | Conceptual Design 1|Conceptual Design 2 | Conceptual Design 3 |Conceptual Design 4|
+|-----|------------------|--------|--------------------|--------------------|---------------------|-------------------|
+|1|Cost|5|||Datum|
+|2|Portable|2||| Datum|
+|3|User friendly|6|||Datum|
+|4|Installation|5||| Datum|
+|5|Safety|9||| Datum|
+|6|Space|3||| Datum|
+|7|Aesthetic|7||| Datum|
+
+## <U>3.Justification for score given</U>
+
+     Table(iii): Justification table.
+
+|Sl.no|Design|Objective|Score Allocated|Justification|
+|-----|------|---------|---------------|-------------|
+|1|Design 1|<Br>Aesthetics</Br><Br>Cost</Br><Br>Installation</Br><Br>Safety</Br><Br>Ease to use</Br><Br>Maintenance</Br><Br>Space</Br>||<Br></Br><Br></Br><Br></Br><Br></Br><Br></Br><Br></Br><Br></Br>|
+
+
