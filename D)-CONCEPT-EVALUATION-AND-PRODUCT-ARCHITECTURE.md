@@ -35,3 +35,8 @@
 |1|Design 1|<Br>Aesthetics</Br><Br>Cost</Br><Br>Installation</Br><Br>Safety</Br><Br>Ease to use</Br><Br>Maintenance</Br><Br>Space</Br>||<Br></Br><Br></Br><Br></Br><Br></Br><Br></Br><Br></Br><Br></Br>|
 
 
+## <U>4.Selected Design</Ul>
+
+       Table(i): Conceptual Design 1.
+
+<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/design-2.jpeg" alt="Selected Design" width="680px" height="620px">
