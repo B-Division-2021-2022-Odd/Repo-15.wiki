@@ -40,3 +40,8 @@
        Table(i): Conceptual Design 1.
 
 <img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/design-2.jpeg" alt="Selected Design" width="680px" height="620px">
+
+
+## <U>4.Function Clustering</U>
+
+## <U>5.Interaction between Subsystems</U>
