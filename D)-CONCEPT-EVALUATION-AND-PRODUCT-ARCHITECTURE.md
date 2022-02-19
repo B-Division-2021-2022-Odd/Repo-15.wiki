@@ -31,7 +31,7 @@
 
 |Sl.no|Design|Objective|Score Allocated|Justification|
 |-----|------|---------|---------------|-------------|
-|1|Design 1|<Br>Aesthetics</Br><Br>Cost</Br><Br>Installation</Br><Br>Safety</Br><Br>Ease to use</Br><Br>Maintenance</Br><Br>Space</Br>||<Br></Br><Br></Br><Br></Br><Br></Br><Br></Br><Br></Br><Br></Br>|
+|1|Design 1|<Br>Aesthetics</Br><Br>Cost</Br><Br>Installation</Br><Br>Safety</Br><Br>Ease to use</Br><Br>Maintenance</Br><Br>Space</Br>||<Br></Br><Br></Br><Br></Br><Br></Br><Br></Br><Br></Br><Br></Br>|34|
 
 
 ## <U>4.Selected Design</Ul>
