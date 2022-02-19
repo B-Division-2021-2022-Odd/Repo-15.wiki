@@ -18,13 +18,13 @@
 
 |Sl.no| Design objectives| weight | Conceptual Design 1|Conceptual Design 2 | Conceptual Design 3 |Conceptual Design 4|
 |-----|------------------|--------|--------------------|--------------------|---------------------|-------------------|
-|1|Cost|5|||Datum|
-|2|Portable|2||| Datum|
-|3|User friendly|6|||Datum|
-|4|Installation|5||| Datum|
-|5|Safety|9||| Datum|
-|6|Space|3||| Datum|
-|7|Aesthetic|7||| Datum|
+|1|Cost|5|0|1|Datum|1
+|2|Portable|2|1|0| Datum|1
+|3|User friendly|6|1|1|Datum|0
+|4|Installation|5|1|0| Datum|1
+|5|Safety|9|1|1|Datum|0
+|6|Space|3|0|0|Datum|0
+|7|Aesthetic|7|0|1| Datum|1
 
 ## <U>3.Justification for score given</U>
 
