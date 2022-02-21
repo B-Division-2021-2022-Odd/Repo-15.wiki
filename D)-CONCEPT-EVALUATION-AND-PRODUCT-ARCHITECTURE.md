@@ -22,9 +22,9 @@
 |2|Portable|2|+|++| Datum|++
 |3|User friendly|6|++|+|Datum|+
 |4|Installation|5|+|+| Datum|+
-|5|Safety|9|+|+|Datum|0
+|5|Safety|9|++|+|Datum|0
 |6|Space|3|--|0|Datum|-
-|7|Aesthetic|7|+|+| Datum|+
+|7|Aesthetic|7|++|+| Datum|+
 ## <U>3.Justification for score given</U>
 
      Table(iii): Justification table.
