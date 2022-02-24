@@ -32,7 +32,7 @@
 |Sl.no|Design|Objective|Score Allocated|Justification|
 |-----|------|---------|---------------|-------------|
 |01|Design 1|Aesthetics|50|
-| |       |  Cost|
+| |       |  Cost|      
 | |       | Installation|
 | |      |  Safety| 
 | |       |  Ease to use|
