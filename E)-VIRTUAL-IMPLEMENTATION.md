@@ -1,14 +1,16 @@
 ## <U>1.3D Modelling</U>
 
- <img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Tank.png" alt="Model shaft" width="680px" height="500px">
+ <img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Tank.png" width="680px" height="500px">
  
                             Image(i): Model Tank.
 
- <img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/WhatsApp%20Image%202022-02-24%20at%2011.06.09%20AM.jpeg" alt="Model Funnel" width="680px" height="500px">
+ <img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/WhatsApp%20Image%202022-02-24%20at%2011.06.09%20AM.jpeg" width="680px" height="500px">
 
                            Image(ii): Model Funnel
 
-<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/model%20shaft.png" alt="Model shaft" width="680px height="500px">
+<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/model%20shaft.png" width="680px" height="500px">
+
+                          Image(iii): Model Shaft
 
 ## <U>2.Circuit Diagram</U>
 
@@ -16,7 +18,6 @@
 
 
 ## <U>3.Flow Chart</U>
-    
 ## <U>4.Bill of Material(BOM)</U>
   
 ![image](https://user-images.githubusercontent.com/96853392/155462881-c39c16b0-1252-427b-9f59-42c6f26157ee.png)
