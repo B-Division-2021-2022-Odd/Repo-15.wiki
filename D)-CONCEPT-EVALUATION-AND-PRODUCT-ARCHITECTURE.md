@@ -31,7 +31,7 @@
 
 |Sl.no|Design|Objective|Score Allocated|Justification|
 |-----|------|---------|---------------|-------------|
-|01|Design 1|Aesthetics||5|
+|01|Design 1|Aesthetics|5|
 | |       |  Cost|      2|
 | |       | Installation|12|
 | |      |  Safety| 5|
@@ -39,28 +39,22 @@
 | |       |  Maintenance|-6|
 | |       |   Space|14|
 | |       |     |       |    |
-|02|Design 2|Aesthetics||    
-| |       |Cost |
-| |      |Installation|
-| |      |Safety|
-| |       |  Ease to use|
-| |       |  Maintenance|
-| |       |   Space|
+|02|Design 2|Aesthetics|10||    
+| |       |Cost |2|
+| |      |Installation|6|
+| |      |Safety|5|
+| |       |  Ease to use|9
+| |       |  Maintenance|0|
+| |       |   Space|7|
 | |       |     |       |    |
-|03|Design 3| Aesthetics||
-| |       |Cost |
-| |      |Installation|
-| |      |Safety|
-| |       |  Ease to use|
-| |       |  Maintenance|
-| |       |   Space|
-|04|Design 4| Aesthetics||
-| |       |Cost |
-| |      |Installation|
-| |      |Safety|
-| |       |  Ease to use|
-| |       |  Maintenance|
-| |       |   Space|
+|03|Design 3| datum|-||
+|04|Design 4| Aesthetics|5|
+| |       |Cost |4|
+| |      |Installation|6|
+| |      |Safety|5|
+| |       |  Ease to use|0|
+| |       |  Maintenance|-3|
+| |       |   Space|7
 ## <U>4.Selected Design</Ul>
 
        Table(i): Conceptual Design 1.
