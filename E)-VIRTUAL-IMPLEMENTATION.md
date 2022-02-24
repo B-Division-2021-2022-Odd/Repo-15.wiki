@@ -1,4 +1,15 @@
 ## <U>1.3D Modelling</U>
+
+ <img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Tank.png" alt="Model shaft" width="680px" height="500px">
+ 
+                            Image(i): Model Tank.
+
+ <img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/WhatsApp%20Image%202022-02-24%20at%2011.06.09%20AM.jpeg" alt="Model Funnel" width="680px" height="500px">
+
+                           Image(ii): Model Funnel
+
+<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/model%20shaft.png" alt="Model shaft" width="680px height="500px">
+
 ## <U>2.Circuit Diagram</U>
 
  <img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Circuit.png" alt="Circuit" width="650px" height="480px">   
