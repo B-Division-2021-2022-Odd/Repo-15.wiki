@@ -1,5 +1,9 @@
 ## <U>1.3D Modelling</U>
 ## <U>2.Circuit Diagram</U>
+
+ <img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Circuit.png" alt="Circuit" width="650px" height="480px">   
+
+
 ## <U>3.Flow Chart</U>
 ## <U>4.Bill of Material(BOM)</U>
   
