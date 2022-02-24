@@ -31,14 +31,22 @@
 
 |Sl.no|Design|Objective|Score Allocated|Justification|
 |-----|------|---------|---------------|-------------|
-|1|Design 1|Aesthetics|
+|01|Design 1|Aesthetics|50|
 | |       |  Cost|
 | |       | Installation|
-| |       |  Safety|
+| |      |  Safety| 
 | |       |  Ease to use|
 | |       |  Maintenance|
 | |       |   Space|
-
+| |       |     |       |    |
+|02|Design 2|Aesthetics||    
+| |       |Cost |
+| |      |Installation|
+| |      |Safety|
+| |       |  Ease to use|
+| |       |  Maintenance|
+| |       |   Space|
+| |       |     |       |    |
 ## <U>4.Selected Design</Ul>
 
        Table(i): Conceptual Design 1.
