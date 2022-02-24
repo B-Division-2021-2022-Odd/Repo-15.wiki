@@ -31,13 +31,13 @@
 
 |Sl.no|Design|Objective|Score Allocated|Justification|
 |-----|------|---------|---------------|-------------|
-|01|Design 1|Aesthetics||
-| |       |  Cost|      
-| |       | Installation|
-| |      |  Safety| 
-| |       |  Ease to use|
-| |       |  Maintenance|
-| |       |   Space|
+|01|Design 1|Aesthetics||5|
+| |       |  Cost|      2|
+| |       | Installation|12|
+| |      |  Safety| 5|
+| |       |  Ease to use|18|
+| |       |  Maintenance|-6|
+| |       |   Space|14|
 | |       |     |       |    |
 |02|Design 2|Aesthetics||    
 | |       |Cost |
