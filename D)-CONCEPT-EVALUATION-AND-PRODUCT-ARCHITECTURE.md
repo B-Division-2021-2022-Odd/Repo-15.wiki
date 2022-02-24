@@ -47,7 +47,7 @@
 | |       |  Maintenance|
 | |       |   Space|
 | |       |     |       |    |
-| |Design 4| Aesthetics|24|
+|03|Design 4| Aesthetics|24|
 | |       |Cost |
 | |      |Installation|
 | |      |Safety|
