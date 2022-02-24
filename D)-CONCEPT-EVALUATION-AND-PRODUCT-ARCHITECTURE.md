@@ -39,7 +39,7 @@
 | |       |  Maintenance|
 | |       |   Space|
 | |       |     |       |    |
-|02|Design 2|Aesthetics||    
+|02|Design 2|Aesthetics|51|    
 | |       |Cost |
 | |      |Installation|
 | |      |Safety|
@@ -47,6 +47,13 @@
 | |       |  Maintenance|
 | |       |   Space|
 | |       |     |       |    |
+| |Design 4| Aesthetics|24|
+| |       |Cost |
+| |      |Installation|
+| |      |Safety|
+| |       |  Ease to use|
+| |       |  Maintenance|
+| |       |   Space|
 ## <U>4.Selected Design</Ul>
 
        Table(i): Conceptual Design 1.
