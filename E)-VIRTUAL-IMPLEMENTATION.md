@@ -12,6 +12,14 @@
 
                           Image(iii): Model Shaft
 
+<img src="" alt="" width="680px" height="500px">
+
+                          Image(iv)
+
+<img src="" alt="" width="680px" height="500px">
+
+                          Image(v)
+
 ## <U>2.Circuit Diagram</U>
 
  <img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Circuit.png" alt="Circuit" width="650px" height="480px">   
