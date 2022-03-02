@@ -8,7 +8,7 @@
 
                            Image(ii): Model Funnel
 
-<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/model%20shaft.png" width="680px" height="500px">
+<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/model%20shaft.png" width="670px" height="550px">
 
                           Image(iii): Model Shaft
 
