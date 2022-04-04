@@ -79,7 +79,17 @@
 
 ## <U>5.Interaction between Subsystems</U>
 
-   Table(i):
+
+      Table(i):
+
+|Sl.no|Subsystem|
+|----|----|
+|1|Adding Unit|
+|2|Mixing Unit|
+|3|Indication Unit|
+|4|Dispensing Unit|
+
+       Table(ii):
 
 |Adding Unit|Mixing Unit|Indication Unit|Dispensing Unit|
 |---|----|----|----|
@@ -87,7 +97,7 @@
 |Data|No|No|No|
 |Material|Yes|No|No|
 
-           Table(ii):
+           Table(iii):
 
 |Mixing Unit|Indication Unit|Dispensing Unit|Adding Unit|
 |---|----|----|----|
@@ -95,7 +105,7 @@
 |Data|Yes|Yes|No|
 |Material|No|Yes|No|
 
-           Table(iii):
+           Table(iv):
 
 |Indication Unit|Dispensing Unit|Adding Unit|Mixing Unit|
 |---|----|----|----|
@@ -103,7 +113,7 @@
 |Data|Yes|No|Yes|
 |Material|No|No|No|
 
-           Table(iv):
+           Table(v):
 
 |Dispensing Unit|Adding Unit|Mixing Unit|Indication Unit|
 |---|----|----|----|
