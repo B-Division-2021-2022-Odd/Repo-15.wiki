@@ -1,6 +1,6 @@
 # <I><U>Need Statement:
 
-  A Food Industry uses machines to mix the Ingredients. Due to the Pandemic, there is a shortage of man power and the Authorities of the industry wish to have an Automatic Mixing Machine for their work.
+  A Food Industry uses machines to mix the Ingredients. Due to the Pandemic, there is a shortage of manpower and the Authorities of the industry wish to have an Automatic Mixing Machine for their work.
 
 ## 1. <U>Questions and Answers:
 
@@ -10,14 +10,14 @@
 |1|What kind of machine should it be?|Automatic|Objective|
 |2|How many types of mixing it should perform?|Single|Objective|
 |3|How long are you willing to run the machine for a day?|3Hours|Constrain|
-|4|What should be the capacity of machine?|2Ltrs|Constrain|
+|4|What should be the capacity of the machine?|2Ltrs|Constrain|
 |5|Should the machine be Portable?|Yes|Object|
-|6|What should be the Dimensions of the machine?|Length=2ft, Height=2ft|Constrain|
+|6|What should be the dimensions of the machine?|Length=2ft, Height=2ft|Constrain|
 |7|Should the machine have an indicator?|Yes|Function|
 |8|What should be the budget of the machine?|Rupee.5000|Constrain|
 |9|Should the machine be user friendly?|Yes|Objective|
 |10|Any other requirements?|It should perform clean Mixing|Function|
-|11|Should the machine have storage system?|Yes|Function|
+|11|Should the machine have a storage system?|No|Function|
 
 
 ## 2.<U> Requirements and Survey Results:
@@ -25,7 +25,7 @@
               Table(ii): Observation from a survey report
 |Sl.No|Observations|Requirements|
 |-----|------------|------------|
-|1|Materials to be used|Environmental friendly|
+|1| Material to be used|Environmental friendly|
 |2|Weight of machine|Easy to move|
 |3|User interface|Easy to understand the working and friendly|
 
@@ -44,38 +44,38 @@
 
 
 ### Problem Definition 01:-
-<I>Design an Automatic mixing machine, which should perform neat and clean mixing, should also be portable and user-friendly.
+<I>Design an Automatic mixing machine, which should perform neat and clean mixing, and should also be portable and user-friendly.
 
 
-## <U>4. Identifying the Constrains:
+## <U>4. Identifying the Constraints:
 
       Table(iv): Identified Constraints
 
 |Sl.No|Constrain|
 |-----|---------|
 |1|The Machine should work for 3Hrs a Day|
-|2|The Machine Capacity should be up-to 2Ltrs|
+|2|The Machine Capacity should be up to 2Ltrs|
 |3|Dimension should be 4cubic.ft|
 |5|Cost of the machine should be under rupee.5000|
-|6|The weight of the Machine should be upto 5Kgs.|
+|6|The weight of the Machine should be up to 5Kgs.|
 
 
 ### Problem Definition 02:-
-<I>Design an Automatic mixing machine, which should perform neat and clean mixing, should also be portable and user-friendly. The Machine should be capable to work for 3Hrs. a day, and its capacity should be up-to 2Ltrs. The volume should not be more than 4Cubic.ft, And the cost of Machine should be less than Rs.5000. 
+<I>Design an Automatic mixing machine, which should perform neat and clean mixing, and should also be portable and user-friendly. The Machine should be capable to work for 3Hrs a day and its capacity should be up to 2Ltrs. The volume should not be more than 4Cubic.ft, And the cost of the Machine should be less than Rs.5000. 
 
 
 
 ## <U>5. Identifying the Functions:-
 |Sl.No|Functions|
 |-----|--------|
-|1|Adding of the Raw material|
+|1|Adding the Raw material|
 |2|Hygienic mixing|
 |3|Display|
 |4|Indicate|
 
 
 ### Problem Definition 03:-
-<I>Design an automatic machine, that perform's a hygenic mixing and has display system of on going process , which should have a indicator to notify after the completion of given task. The machine should also be portable and user-friendly and be able to run for 3 Hrs a day. It should have a carrying capacity of 2ltrs. And the machine should be designed below 5000rs. Also the machine should be able to to indicate the user that the mixing have completed sucessfully.
+<I>Design an automatic machine, that performs hygienic mixing, which should have an indicator to notify after the completion of a given task. The machine should also be portable and user-friendly and be able to run for 3 Hrs a day. It should have a carrying capacity of 2ltrs. And the machine should be designed below 5000rs. Also, the machine should be able to to indicate the user that the mixing has been completed successfully.
 
 
 
