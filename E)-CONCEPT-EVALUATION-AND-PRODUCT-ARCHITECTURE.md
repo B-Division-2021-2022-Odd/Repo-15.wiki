@@ -6,7 +6,7 @@
 |-----|----------|------|
 |1|Cost|5|
 |2|Portable|2|
-|3|User friendly|6|
+|3| User-friendly |6|
 |4|Installation|5|
 |5|Safety|9|
 |6|Space|3|
@@ -19,7 +19,7 @@
 |Sl.no| Design objectives| weight | Conceptual Design 1|Conceptual Design 2 | Conceptual Design 3 |Conceptual Design 4|
 |-----|------------------|--------|--------------------|--------------------|---------------------|-------------------|
 |1|Cost|5|+|++|Datum|+
-|2|Portable|2|+|++| Datum|++
+|2|Portability|2|+|++| Datum|++
 |3|User friendly|6|++|+|Datum|+
 |4|Installation|5|+|+| Datum|+
 |5|Safety|9|++|+|Datum|0
@@ -29,32 +29,46 @@
 
      Table(iii): Justification table.
 
-|Sl.no|Design|Objective|Score Allocated|Justification|
-|-----|------|---------|---------------|-------------|
-|01|Design 1|Aesthetics|5|
-| |       |  Cost|      2|
-| |       | Installation|12|
-| |      |  Safety| 5|
-| |       |  Ease to use|18|
-| |       |  Maintenance|-6|
-| |       |   Space|14|
+|Design No.|Objective|Score Allocated|Justification|
+|------|---------|---------------|-------------|
+| 01|
+| |Cost||
+| | Portability||
+| | User-frendily||
+| | Installation||
+| | Safety||
+| | Space||
+| |Aesthetic||
 | |       |     |       |    |
-|02|Design 2|Aesthetics|10||    
-| |       |Cost |2|
-| |      |Installation|6|
-| |      |Safety|5|
-| |       |  Ease to use|9
-| |       |  Maintenance|0|
-| |       |   Space|7|
+| 02|
+| |Cost||
+| | Portability||
+| | User-frendily||
+| | Installation||
+| | Safety||
+| | Space||
+| |Aesthetic||
 | |       |     |       |    |
-|03|Design 3| datum|-||
-|04|Design 4| Aesthetics|5|
-| |       |Cost |4|
-| |      |Installation|6|
-| |      |Safety|5|
-| |       |  Ease to use|0|
-| |       |  Maintenance|-3|
-| |       |   Space|7
+| 03|
+| |Cost||
+| | Portability||
+| | User-frendily||
+| | Installation||
+| | Safety||
+| | Space||
+| |Aesthetic||
+| |       |     |       |    |
+| 04|
+| |Cost||
+| | Portability||
+| | User-frendily||
+| | Installation||
+| | Safety||
+| | Space||
+| |Aesthetic||
+| |       |     |       |    |
+
+
 ## <U>4.Selected Design</Ul>
 
        Table(i): Conceptual Design 1.
