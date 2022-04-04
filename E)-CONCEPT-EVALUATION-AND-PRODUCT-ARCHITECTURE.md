@@ -32,13 +32,13 @@
 |Design No.|Objective|Score Allocated|Justification|
 |------|---------|---------------|-------------|
 | 01|
-| |Cost||
-| | Portability||
-| | User-frendily||
-| | Installation||
-| | Safety||
-| | Space||
-| |Aesthetic||
+| |Cost|6|It costs reasonable to manufacture|
+| | Portability|3|Easy to move due to compactness in the design|
+| | User-frendily|8|Integrated design makes it easy to use|
+| | Installation|6|Easy to install as it comes in a whole|
+| | Safety|11|Highly safe because everything remains untouched|
+| | Space|1|Takes much space|
+| |Aesthetic|9|Very good Design|
 | |       |     |       |    |
 | 02|
 | |Cost||
