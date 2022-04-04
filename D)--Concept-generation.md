@@ -16,7 +16,7 @@
 <img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/function%20chart.jpeg " alt="Function tree" width="720px" height="630px">
 
 
-## <U>5. Establishing Means-Morphological chart</U>
+## <U>3.Morphological chart</U>
 
          Table(ii): Morphological chart
 
@@ -30,7 +30,7 @@
 |6|Motor|<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/DC%20motor.jpg" alt="DC Motor" width="80px" height="80px"><Br>D.C. Motor</Br>|<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Stepper%20motor.jpg" alt="Stepper motor" width="80px" height="80px"><Br>Stepper Motor</Br>|<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Servo%20motor.jpg" alt="Servo motor" width="80px" height="80px"><Br>Servo Motor</Br>||
 
 
-## <U>6. Generated Concepts</U>
+## <U>4. Generated Concepts</U>
 
 <U><B>4.1 Concept-1</B></U>
 <Br><img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/design-2.jpeg" alt="Balaji's design" width="680px" height="490px"></Br>
