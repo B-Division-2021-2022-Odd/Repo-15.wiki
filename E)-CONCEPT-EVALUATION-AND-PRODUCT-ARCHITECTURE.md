@@ -19,12 +19,13 @@
 |Sl.no| Design objectives| weight | Conceptual Design 1|Conceptual Design 2 | Conceptual Design 3 |Conceptual Design 4|
 |-----|------------------|--------|--------------------|--------------------|---------------------|-------------------|
 |1|Cost|5|+|++|Datum|+
-|2|Portability|2|+|++| Datum|++
-|3|User friendly|6|++|+|Datum|+
-|4|Installation|5|+|+| Datum|+
-|5|Safety|9|++|+|Datum|0
-|6|Space|3|--|0|Datum|-
-|7|Aesthetic|7|++|+| Datum|+
+|2|Portability|2|+|++| Datum|++|
+|3|User friendly|6|++|+|Datum|+|
+|4|Installation|5|+|+| Datum|+|
+|5|Safety|9|++|+|Datum|0|
+|6|Space|3|--|0|Datum|-|
+|7|Aesthetic|7|++|0| Datum|+|
+
 ## <U>3.Justification for score given</U>
 
      Table(iii): Justification table.
@@ -41,22 +42,22 @@
 | |Aesthetic|9|Very good Design|
 | |       |     |       |    |
 | 02|
-| |Cost||
-| | Portability||
-| | User-frendily||
-| | Installation||
-| | Safety||
-| | Space||
-| |Aesthetic||
+| |Cost|7|It costs less to manufacture it|
+| | Portability|4|Easy to move|
+| | User-frendily|7|Easy to understand its working|
+| | Installation|6|Integrated manufacturing makes it easy to install|
+| | Safety|10|Safe to use|
+| | Space|3|Takes less space|
+| |Aesthetic|7|Good design|
 | |       |     |       |    |
 | 03|
-| |Cost||
-| | Portability||
-| | User-frendily||
-| | Installation||
-| | Safety||
-| | Space||
-| |Aesthetic||
+| |Cost|Datum|
+| | Portability|Datum|
+| | User-frendily|Datum|
+| | Installation|Datum|
+| | Safety|Datum|
+| | Space|Datum|
+| |Aesthetic|Datum|
 | |       |     |       |    |
 | 04|
 | |Cost||
