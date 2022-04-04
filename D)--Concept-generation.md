@@ -6,7 +6,7 @@
 |-----|---------|
 |1|Adding the Raw material|
 |2|Indicate the on/off state of the motor|
-|3|Indicate the start of process|
+|3|Indicate the start of the process|
 |4|Mixing the Ingridents|
 |5|Dispensing the mixed Product|
 |6|Indicate the process completion| 
@@ -15,15 +15,6 @@
 
 <img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/function%20chart.jpeg " alt="Function tree" width="720px" height="630px">
 
-## <U>3. Function clustering</U>
-
-<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Clustring%20Chart.png" alt="Function clustering" width="550px" height="550px">
-
-## <U>4. Sub Systems Identified
-          1.Adding unit
-          2.Mixing unit
-          3.Interface unit
-          4.Dispencing
 
 ## <U>5. Establishing Means-Morphological chart</U>
 
