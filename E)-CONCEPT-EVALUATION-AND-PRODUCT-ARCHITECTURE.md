@@ -59,9 +59,11 @@
 
        Table(i): Conceptual Design 1.
 
-<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/design-2.jpeg" alt="Selected Design" width="680px" height="620px">
+<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/design-2.jpeg" alt="Selected Design" width="620px" height="560px">
 
 
 ## <U>4.Function Clustering</U>
+
+<img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Clustring%20Chart.png" alt="Function clustering" width="630px" height="570px" >
 
 ## <U>5.Interaction between Subsystems</U>
