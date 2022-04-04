@@ -78,3 +78,35 @@
 <img src="https://github.com/B-Division-2021-2022-Odd/Repo-15/blob/main/Clustring%20Chart.png" alt="Function clustering" width="630px" height="570px" >
 
 ## <U>5.Interaction between Subsystems</U>
+
+   Table(i):
+
+|Adding Unit|Mixing Unit|Indication Unit|Dispensing Unit|
+|---|----|----|----|
+|Spatial Interaction|Yes|No|No|
+|Data|No|No|No|
+|Material|Yes|No|No|
+
+           Table(ii):
+
+|Mixing Unit|Indication Unit|Dispensing Unit|Adding Unit|
+|---|----|----|----|
+|Spatial Interaction|No|Yes|Yes|
+|Data|Yes|Yes|No|
+|Material|No|Yes|No|
+
+           Table(iii):
+
+|Indication Unit|Dispensing Unit|Adding Unit|Mixing Unit|
+|---|----|----|----|
+|Spatial Interaction|No|No|Yes|
+|Data|Yes|No|Yes|
+|Material|No|No|No|
+
+           Table(iv):
+
+|Dispensing Unit|Adding Unit|Mixing Unit|Indication Unit|
+|---|----|----|----|
+|Spatial Interaction|No|Yes|No|
+|Data|No|No|Yes|
+|Material|No|Yes|No|
