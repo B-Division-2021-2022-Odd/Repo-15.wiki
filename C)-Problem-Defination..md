@@ -20,7 +20,7 @@
 |11|Should the machine have a storage system?|No|Function|
 
 
-## 2.<U> Requirements and Survey Results:
+## 2.<U> Basic Survey and Requirements:
 
               Table(ii): Observation from a survey report
 |Sl.No|Observations|Requirements|
@@ -31,7 +31,7 @@
 
 
 
-##  3.<U>Identifying Objective of Client:
+##  3.<U>Identifying Client's objectives:
 
             Table(iii): Objectives identified
 
@@ -47,7 +47,7 @@
 <I>Design an Automatic mixing machine, which should perform neat and clean mixing, and should also be portable and user-friendly.
 
 
-## <U>4. Identifying the Constraints:
+## <U>4. Identifying Constraints:
 
       Table(iv): Identified Constraints
 
@@ -65,7 +65,7 @@
 
 
 
-## <U>5. Identifying the Functions:-
+## <U>5. Establish Functions:-
 |Sl.No|Functions|
 |-----|--------|
 |1|Adding the Raw material|
